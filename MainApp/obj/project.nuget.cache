@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "ndLDsuTgSI4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\НР\\Desktop\\lesson-21\\MainApp\\MainApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\НР\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\НР\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\НР\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\НР\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
